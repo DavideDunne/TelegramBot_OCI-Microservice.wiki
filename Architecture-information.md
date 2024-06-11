@@ -30,6 +30,7 @@ varchar nombre2 "NULLABLE"
 varchar apellido1
 varchar apellido2 "NULLABLE"
 bool is_manager
+varchar telegram_username
 }
 
 equipo{
