@@ -1,4 +1,5 @@
-## Database made by Peter Sung and Oracle
+## About Database
+### Database made by Peter Sung and Oracle
 ```mermaid
 erDiagram
 todoitem{
@@ -9,7 +10,7 @@ number done
 }
 ```
 
-## Database changed by team project
+### Database changed by team project
 ```mermaid
 erDiagram
 
