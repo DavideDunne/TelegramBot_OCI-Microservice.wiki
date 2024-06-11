@@ -1,5 +1,5 @@
 ## About Database
-### Database made by Peter Sung and Oracle
+### Database initially made by Oracle
 ```mermaid
 erDiagram
 todoitem{
