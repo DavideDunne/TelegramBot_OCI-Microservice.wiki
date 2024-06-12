@@ -17,7 +17,7 @@ erDiagram
 
 tareas {
 number tarea_id PK
-varchar nombre
+varchar titulo
 varchar descripcion
 number usuario_id FK
 bool isDone
