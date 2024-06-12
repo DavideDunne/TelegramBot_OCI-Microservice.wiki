@@ -16,15 +16,15 @@ number done
 erDiagram
 
 tareas {
-number id PK
+number tarea_id PK
 varchar nombre
 varchar descripcion
-number id_usuario FK
+number usuario_id FK
 bool isDone
 }
 
 usuarios{
-number id PK
+number usuario_id PK
 varchar nombre1
 varchar nombre2 "NULLABLE"
 varchar apellido1
