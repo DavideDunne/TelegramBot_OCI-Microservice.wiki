@@ -15,15 +15,15 @@ number done
 ```mermaid
 erDiagram
 
-tarea {
+tareas {
 number id PK
 varchar nombre
 varchar descripcion
 number id_usuario FK
-bool completado
+bool isDone
 }
 
-usuario{
+usuarios{
 number id PK
 varchar nombre1
 varchar nombre2 "NULLABLE"
@@ -33,15 +33,15 @@ bool is_manager
 varchar telegram_username
 }
 
-equipo{
-number id PK
+equipos{
+number equipo_id PK
 varchar nombre
-number id_manager FK
+number manager_id FK
 }
 
 equipo_usuario{
-number id_team FK
-number id_user FK
+number team_id PK,FK
+number user_id PK,FK
 }
 
 tarea }o--||usuario:has
