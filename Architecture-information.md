@@ -44,8 +44,8 @@ number team_id FK
 number user_id FK
 }
 
-tarea }o--||usuario:has
-equipo||--||usuario:has
-equipo_usuario||--||usuario:has
-equipo_usuario}o--||equipo:has
+tareas }o--||usuarios:has
+equipos||--||usuarios:has
+equipo_usuario||--||usuarios:has
+equipo_usuario}o--||equipos:has
 ```
