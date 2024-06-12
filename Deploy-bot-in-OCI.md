@@ -1,1 +1,2 @@
-# Getting started
+This project was based on the [Oracle Live Lab Workshop](https://apexapps.oracle.com/pls/apex/r/dbpm/livelabs/view-workshop?wid=3701&clear=RR,180&session=100587333473587), please follow the Workshop, with the following modified steps:
+- Lab 1 - Task 4: Do not clone from the given GitHub repository, instead clone it by running the following command: `git clone https://github.com/DavideDunne/TelegramBot_OCI-Microservice.git`
