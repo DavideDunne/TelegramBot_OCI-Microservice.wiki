@@ -40,8 +40,8 @@ number manager_id FK
 }
 
 equipo_usuario{
-number team_id PK,FK
-number user_id PK,FK
+number team_id FK
+number user_id FK
 }
 
 tarea }o--||usuario:has
