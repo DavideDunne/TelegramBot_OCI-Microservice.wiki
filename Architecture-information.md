@@ -1,6 +1,10 @@
-## About Database
+# Cloud architecture
+![cloud-diagram1](https://user-images.githubusercontent.com/7783295/116454396-cbfb7a00-a814-11eb-8196-ba2113858e8b.png)
+![cloud-diagram2](https://oracle-livelabs.github.io/developer/springboot-adb-telegram/introduction/images/architecture.png)
+
+# About Database
 Database running on OCI Autonomous Database
-### Database initially made by Oracle
+## Database initially made by Oracle
 ```mermaid
 erDiagram
 todoitem{
@@ -11,7 +15,7 @@ number done
 }
 ```
 
-### Database changed by team project
+## Database changed by team project
 ```mermaid
 erDiagram
 
