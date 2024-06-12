@@ -39,7 +39,7 @@ varchar telegram_userid
 
 equipos{
 number equipo_id PK
-varchar nombre
+varchar nombre_equipo
 number manager_id FK
 }
 
